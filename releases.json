@@ -44,7 +44,7 @@
       "version": "1.7.1",
       "asset": "CupHeads-BepInEx-1.7.1.zip",
       "url": "https://github.com/multiplayereverything/CupHeads/releases/download/v1.7.1/CupHeads-BepInEx-1.7.1.zip",
-      "sha256": "c9862cb5cbb23c19a5e930895984d10352d15440b90d8de2b98d81b20708eb9c",
+      "sha256": "b5366620b02323fd7d844fdeafaa1bec3691acc45bd74fd0c05a33b97ac4dcd5",
       "extras": [
         {
           "dir": "loader",
@@ -62,7 +62,7 @@
       "version": "0.19.3",
       "asset": "DaveTheDiverMP-0.19.3.zip",
       "url": "https://github.com/multiplayereverything/Dave-The-Divers-Coop/releases/download/v0.19.3/DaveTheDiverMP-0.19.3.zip",
-      "sha256": "467f35f07474b6e5dfa74ea9ebe810cf443513c38eb1c35b13fa20b70282df0b",
+      "sha256": "8bcf19ed67f386aa1229a18ae464180c5cf529e144457ffe2c7bfe1961578a9f",
       "extras": [
         {
           "dir": "loader",
@@ -107,7 +107,7 @@
       "version": "0.3.21",
       "asset": "MiSideTogether-0.3.21.zip",
       "url": "https://github.com/multiplayereverything/miside-coop/releases/download/v0.3.21/MiSideTogether-0.3.21.zip",
-      "sha256": "24c5cd84a9536b8d08ab985b48eae663feee4668274cb58f932436b25589a534",
+      "sha256": "8bbce0c2f650418d52e17c31338bdd2a6b3c5350ea55dd387aec935b878ad395",
       "extras": [
         {
           "dir": "loader",
